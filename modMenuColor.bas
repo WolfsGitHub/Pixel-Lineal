@@ -4,12 +4,9 @@ Option Explicit
 'und kann frei verwendet werden. Für eventuelle Schäden wird nicht gehaftet.
 'Geschrieben von Wolfgang Ehrhardt woeh@gmx.de
    
-'Public Declare Function CreateSolidBrush Lib "gdi32" (ByVal crColor As Long) As Long
 Public Declare Function DrawMenuBar Lib "user32" (ByVal hwnd As Long) As Long
-Public Declare Function GetMenu Lib "user32" (ByVal hwnd As Long) As Long
 Public Declare Function GetSystemMenu Lib "user32" (ByVal hwnd As Long, ByVal bRevert As Long) As Long
 Public Declare Function GetMenuItemCountA Lib "user32" Alias "GetMenuItemCount" (ByVal hMenu As Long) As Long
-Public Declare Function GetSubMenu Lib "user32" (ByVal hMenu As Long, ByVal nPos As Long) As Long
 Public Declare Function SetMenuInfo Lib "user32" (ByVal hMenu As Long, Mi As MENUINFO) As Long
 Public Declare Function SetMenuItemBitmaps Lib "user32" ( _
         ByVal hMenu As Long, ByVal nPosition As Long, _
@@ -38,14 +35,14 @@ End Enum
 Private Const MIM_BACKGROUND As Long = &H2&
 Private Const MIM_APPLYTOSUBMENUS As Long = &H80000000
 
-Public Function Convert_OLEtoRBG(ByVal OLEcolor As Long) As Long
+Public Function Convert_OLEtoRBG(ByVal oleColor As Long) As Long
 Const CLR_INVALID = -1
-    If OleTranslateColor(OLEcolor, 0, Convert_OLEtoRBG) Then Convert_OLEtoRBG = CLR_INVALID
+    If OleTranslateColor(oleColor, 0, Convert_OLEtoRBG) Then Convert_OLEtoRBG = CLR_INVALID
 End Function
 
 
 Public Function Set_MenuColor(SetWhat As MenuNFO, _
-    ByVal hwnd As Long, ByVal Color As Long, _
+    ByVal hwnd As Long, ByVal color As Long, _
     Optional MenuIndex As Integer = -1, _
     Optional IncludeSubmenus As Boolean = False) As Boolean
     
@@ -53,7 +50,7 @@ Dim Mi As MENUINFO
 Dim clrref As Long, hSysMenu As Long, mHwnd As Long
          
     On Error GoTo Set_MenuColor_Error
-    clrref = Convert_OLEtoRBG(Color)
+    clrref = Convert_OLEtoRBG(color)
     Mi.cbSize = Len(Mi)
     Mi.hbrBack = CreateSolidBrush(clrref)
     
@@ -64,7 +61,7 @@ Dim clrref As Long, hSysMenu As Long, mHwnd As Long
             
         Case nfoMenuColor
             If MenuIndex = -1 Then
-                Set_MenuColor = Set_MenuColor(nfoMenuBarColor, hwnd, Color)
+                Set_MenuColor = Set_MenuColor(nfoMenuBarColor, hwnd, color)
                 Exit Function
             End If
             

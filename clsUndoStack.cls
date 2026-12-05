@@ -11,6 +11,14 @@ Attribute VB_GlobalNameSpace = False
 Attribute VB_Creatable = True
 Attribute VB_PredeclaredId = False
 Attribute VB_Exposed = False
+' ==============================================================================
+' Modul:   clsUndoStack
+' Projekt: Pixel-Lineal (Version 4.0)
+' Autor:   WW-Anwendungsentwicklung (W. Wolf) - https://www.ww-a.de
+' Lizenz:  MIT License - Freie Verwendung, Bearbeitung und Weitergabe gestattet,
+'          sofern dieser Urheberrechts- und Lizenzvermerk erhalten bleibt.
+'          Ohne Gewährleistung / Haftung für eventuelle Schäden.
+' ==============================================================================
 Option Explicit
 Const MAX_UNDO_STEPS As Integer = 24
 Private mCur As Integer

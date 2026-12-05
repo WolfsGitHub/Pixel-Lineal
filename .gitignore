@@ -1,13 +1,27 @@
-# Exclude binary files
+# VB6 Workspace & temporäre Dateien
+*.vbw
+*.tmp
+*.bak
+*.log
+*.scc
+*.dca
+*.dsr
+*.dsx
+
+# Kompilierte Binärdateien (gehören in GitHub Releases, nicht in den Source-Tree)
 *.exe
 *.dll
 *.ocx
-*.zip
+*.obj
+*.exp
+*.lib
+*.pdb
 
-# Exclude user-specific files
-*.vbw
-*.csi
-*.lvw
+# Windows & Editor-Artefakte
 Thumbs.db
-sync.ffs_db
-
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+.vscode/
+.vs/

@@ -6,13 +6,14 @@ Begin VB.Form frmMagColor
    ClientTop       =   0
    ClientWidth     =   1200
    ControlBox      =   0   'False
+   Icon            =   "MagColor.frx":0000
    KeyPreview      =   -1  'True
    LinkTopic       =   "Form1"
-   MouseIcon       =   "MagColor.frx":0000
+   MouseIcon       =   "MagColor.frx":000C
    MousePointer    =   99  'Benutzerdefiniert
-   ScaleHeight     =   80
+   ScaleHeight     =   100
    ScaleMode       =   3  'Pixel
-   ScaleWidth      =   80
+   ScaleWidth      =   100
    ShowInTaskbar   =   0   'False
    StartUpPosition =   3  'Windows-Standard
    Begin VB.PictureBox picMagColor 
@@ -21,9 +22,9 @@ Begin VB.Form frmMagColor
       ForeColor       =   &H80000008&
       Height          =   1080
       Left            =   240
-      ScaleHeight     =   70
+      ScaleHeight     =   88
       ScaleMode       =   3  'Pixel
-      ScaleWidth      =   70
+      ScaleWidth      =   88
       TabIndex        =   0
       Top             =   240
       Width           =   1080
@@ -34,22 +35,41 @@ Attribute VB_GlobalNameSpace = False
 Attribute VB_Creatable = False
 Attribute VB_PredeclaredId = True
 Attribute VB_Exposed = False
+' ==============================================================================
+' Modul:   frmMagColor
+' Projekt: Pixel-Lineal (Version 4.0)
+' Autor:   WW-Anwendungsentwicklung (W. Wolf) - https://www.ww-a.de
+' Lizenz:  MIT License - Freie Verwendung, Bearbeitung und Weitergabe gestattet,
+'          sofern dieser Urheberrechts- und Lizenzvermerk erhalten bleibt.
+'          Ohne Gewährleistung / Haftung für eventuelle Schäden.
+' ==============================================================================
 Option Explicit
-Private lScaleWidth As Long, lScaleHeight As Long
+
 Private Const XFACTOR As Long = 8
+
 Public PipColor As Long
 Public PicColorTarget As Label
 
+Private lScaleWidth As Long
+Private lScaleHeight As Long
+
+' ==============================================================================
+' Friend Prozeduren (alphabetisch)
+' ==============================================================================
+
 Friend Sub PrintMagColor(tCursorPos As POINTAPI)
-Dim lDeskDC As Long
-Dim i As Integer
-Const DELTA_SHIFT As Long = 8
+    Dim lDeskDC As Long
+    Dim i As Integer
+    Const DELTA_SHIFT As Long = 8
+
     Me.Move (tCursorPos.X - DELTA_SHIFT) * LTwipsPerPixelX, (tCursorPos.Y - DELTA_SHIFT) * LTwipsPerPixelY
-    'Bild übertragen
+
+    ' Bild übertragen
     lDeskDC = GetDC(0&)
     StretchBlt picMagColor.hDC, 0, 0, lScaleWidth * XFACTOR, lScaleHeight * XFACTOR, _
-      lDeskDC, tCursorPos.X - (XFACTOR \ 2), tCursorPos.Y - (XFACTOR \ 2), lScaleWidth, lScaleHeight, SRCCOPY
+               lDeskDC, tCursorPos.X - (XFACTOR \ 2), tCursorPos.Y - (XFACTOR \ 2), lScaleWidth, lScaleHeight, SRCCOPY
     ReleaseDC 0&, lDeskDC
+
     For i = 7 To 64 Step 8
         picMagColor.Line (0, i)-(71, i)
         picMagColor.Line (i, 0)-(i, 71)
@@ -57,9 +77,14 @@ Const DELTA_SHIFT As Long = 8
     picMagColor.Line (30, 30)-(40, 40), vbRed, B
 End Sub
 
+' ==============================================================================
+' Private Prozeduren (alphabetisch)
+' ==============================================================================
+
 Private Sub Form_KeyDown(KeyCode As Integer, Shift As Integer)
-Dim deltaX As Long, deltaY As Long
-Dim tCursorPos As POINTAPI
+    Dim deltaX As Long, deltaY As Long
+    Dim tCursorPos As POINTAPI
+
     Select Case KeyCode
         Case vbKeyEscape:   Me.Hide
         Case vbKeyLeft:     deltaX = -1
@@ -70,6 +95,7 @@ Dim tCursorPos As POINTAPI
             SetPipColor
             Me.Hide
     End Select
+
     If deltaX <> 0 Or deltaY <> 0 Then
         GetCursorPos tCursorPos
         If SetCursorPos(tCursorPos.X + deltaX, tCursorPos.Y + deltaY) Then
@@ -79,11 +105,11 @@ Dim tCursorPos As POINTAPI
 End Sub
 
 Private Sub Form_Load()
-    If WindowsVersion >= 100 Then 'Win10
+    If WindowsVersion >= 100 Then ' Win10
         PipColor = &H1000000
         Me.Width = (picMagColor.Left + picMagColor.Width) * LTwipsPerPixelX
         Me.Height = (picMagColor.Top + picMagColor.Height) * LTwipsPerPixelY
-        Me.BackColor = vbCyan
+        Me.backColor = vbCyan
         SetWindowLong Me.hwnd, GWL_EXSTYLE, GetWindowLong(Me.hwnd, GWL_EXSTYLE) Or WS_EX_LAYERED
         SetLayeredWindowAttributes Me.hwnd, vbCyan, 0&, LWA_COLORKEY
     Else
@@ -102,9 +128,10 @@ Private Sub Form_MouseDown(Button As Integer, Shift As Integer, X As Single, Y A
 End Sub
 
 Private Sub Form_MouseMove(Button As Integer, Shift As Integer, X As Single, Y As Single)
-Dim tCursorPos As POINTAPI
+    Dim tCursorPos As POINTAPI
+
     GetCursorPos tCursorPos
-    If Not PicColorTarget Is Nothing Then PicColorTarget.BackColor = GetPxColor(tCursorPos)
+    If Not PicColorTarget Is Nothing Then PicColorTarget.backColor = GetPxColor(tCursorPos)
     PrintMagColor tCursorPos
 End Sub
 
@@ -114,8 +141,9 @@ Private Sub Form_Resize()
 End Sub
 
 Private Sub SetPipColor(Optional Button As Integer = vbLeftButton)
-Dim tCursorPos As POINTAPI
-Dim lDeskDC As Long
+    Dim tCursorPos As POINTAPI
+    Dim lDeskDC As Long
+
     lDeskDC = GetDC(0&)
     GetCursorPos tCursorPos
     If Button = vbLeftButton Then
@@ -123,8 +151,6 @@ Dim lDeskDC As Long
     ElseIf Button = vbRightButton Then
         PipColor = GetPixel(lDeskDC, tCursorPos.X, tCursorPos.Y) * -1
     End If
+    ReleaseDC 0&, lDeskDC
 End Sub
-
-
-
 

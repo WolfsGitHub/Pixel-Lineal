@@ -20,15 +20,15 @@ Private Declare Function VirtualProtect Lib "kernel32" (ByVal lpAddress As Long,
 Private Declare Function VirtualAlloc Lib "kernel32" (ByVal lpAddress As Long, ByVal dwSize As Long, ByVal flAllocationType As Long, ByVal flProtect As Long) As Long
 Private Declare Function CryptStringToBinary Lib "crypt32" Alias "CryptStringToBinaryW" (ByVal pszString As Long, ByVal cchString As Long, ByVal dwFlags As Long, ByVal pbBinary As Long, ByRef pcbBinary As Long, ByRef pdwSkip As Long, ByRef pdwFlags As Long) As Long
 '--- gdi+
-Private Declare Function GdipBitmapLockBits Lib "gdiplus" (ByVal hBitmap As Long, lpRect As Any, ByVal lFlags As Long, ByVal lPixelFormat As Long, uLockedBitmapData As BitmapData) As Long
-Private Declare Function GdipBitmapUnlockBits Lib "gdiplus" (ByVal hBitmap As Long, uLockedBitmapData As BitmapData) As Long
+Private Declare Function GdipBitmapLockBits Lib "GdiPlus" (ByVal hBitmap As Long, lpRect As Any, ByVal lFlags As Long, ByVal lPixelFormat As Long, uLockedBitmapData As BitmapData) As Long
+Private Declare Function GdipBitmapUnlockBits Lib "GdiPlus" (ByVal hBitmap As Long, uLockedBitmapData As BitmapData) As Long
 
 Private Type BitmapData
     Width               As Long
     Height              As Long
-    Stride              As Long
+    stride              As Long
     PixelFormat         As Long
-    Scan0               As Long
+    scan0               As Long
     Reserved            As Long
 End Type
 
@@ -44,17 +44,17 @@ Public Function BlurBitmap( _
     End If
     ReDim dblBuffer(0 To uData.Width - 1, 0 To uData.Height - 1) As Double
     If (AffectChannels And 1) <> 0 Then
-        If Not pvBlurChannel(uData.Scan0, uData.Stride \ 4, 0, 0, uData.Width, uData.Height, sngRadius, 0, dblBuffer) Then
+        If Not pvBlurChannel(uData.scan0, uData.stride \ 4, 0, 0, uData.Width, uData.Height, sngRadius, 0, dblBuffer) Then
             GoTo QH
         End If
     End If
     If (AffectChannels And 2) <> 0 Then
-        If Not pvBlurChannel(uData.Scan0, uData.Stride \ 4, 0, 0, uData.Width, uData.Height, sngRadius, 1, dblBuffer) Then
+        If Not pvBlurChannel(uData.scan0, uData.stride \ 4, 0, 0, uData.Width, uData.Height, sngRadius, 1, dblBuffer) Then
             GoTo QH
         End If
     End If
     If (AffectChannels And 4) <> 0 Then
-        If Not pvBlurChannel(uData.Scan0, uData.Stride \ 4, 0, 0, uData.Width, uData.Height, sngRadius, 2, dblBuffer) Then
+        If Not pvBlurChannel(uData.scan0, uData.stride \ 4, 0, 0, uData.Width, uData.Height, sngRadius, 2, dblBuffer) Then
             GoTo QH
         End If
     End If
@@ -66,7 +66,7 @@ Public Function BlurBitmap( _
     '--- success
     BlurBitmap = True
 QH:
-    If uData.Scan0 <> 0 Then
+    If uData.scan0 <> 0 Then
         Call GdipBitmapUnlockBits(hBitmap, uData)
     End If
 End Function

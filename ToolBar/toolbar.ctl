@@ -4,118 +4,310 @@ Begin VB.UserControl ToolBar
    Appearance      =   0  '2D
    AutoRedraw      =   -1  'True
    BackColor       =   &H80000005&
-   ClientHeight    =   930
+   ClientHeight    =   1560
    ClientLeft      =   0
    ClientTop       =   0
-   ClientWidth     =   13125
-   ScaleHeight     =   62
+   ClientWidth     =   13128
+   ScaleHeight     =   130
    ScaleMode       =   3  'Pixel
-   ScaleWidth      =   875
+   ScaleWidth      =   1094
    ToolboxBitmap   =   "toolbar.ctx":0000
    Begin VB.Timer tRefresh 
       Interval        =   1000
       Left            =   10890
       Top             =   0
    End
+   Begin VB.Image icnArrow 
+      Appearance      =   0  '2D
+      BorderStyle     =   1  'Fest Einfach
+      Height          =   216
+      Index           =   19
+      Left            =   5520
+      Picture         =   "toolbar.ctx":0402
+      ToolTipText     =   "Pfeil"
+      Top             =   1200
+      Visible         =   0   'False
+      Width           =   216
+   End
+   Begin VB.Image icnArrow 
+      Appearance      =   0  '2D
+      BorderStyle     =   1  'Fest Einfach
+      Height          =   216
+      Index           =   17
+      Left            =   5520
+      Picture         =   "toolbar.ctx":078C
+      ToolTipText     =   "Pfeil"
+      Top             =   960
+      Visible         =   0   'False
+      Width           =   216
+   End
+   Begin VB.Image icnArrow 
+      Appearance      =   0  '2D
+      BorderStyle     =   1  'Fest Einfach
+      Height          =   216
+      Index           =   16
+      Left            =   5520
+      Picture         =   "toolbar.ctx":0B16
+      ToolTipText     =   "Pfeil"
+      Top             =   720
+      Visible         =   0   'False
+      Width           =   216
+   End
+   Begin VB.Image icnArrow 
+      Appearance      =   0  '2D
+      BorderStyle     =   1  'Fest Einfach
+      Height          =   216
+      Index           =   15
+      Left            =   5520
+      Picture         =   "toolbar.ctx":0EA0
+      ToolTipText     =   "Pfeil"
+      Top             =   480
+      Visible         =   0   'False
+      Width           =   216
+   End
+   Begin VB.Image icnArrow 
+      Appearance      =   0  '2D
+      BorderStyle     =   1  'Fest Einfach
+      Height          =   216
+      Index           =   14
+      Left            =   5280
+      Picture         =   "toolbar.ctx":122A
+      ToolTipText     =   "Pfeil"
+      Top             =   1200
+      Visible         =   0   'False
+      Width           =   216
+   End
+   Begin VB.Image icnArrow 
+      Appearance      =   0  '2D
+      BorderStyle     =   1  'Fest Einfach
+      Height          =   216
+      Index           =   12
+      Left            =   5280
+      Picture         =   "toolbar.ctx":15B4
+      ToolTipText     =   "Pfeil"
+      Top             =   960
+      Visible         =   0   'False
+      Width           =   216
+   End
+   Begin VB.Image icnArrow 
+      Appearance      =   0  '2D
+      BorderStyle     =   1  'Fest Einfach
+      Height          =   216
+      Index           =   11
+      Left            =   5280
+      Picture         =   "toolbar.ctx":193E
+      ToolTipText     =   "Pfeil"
+      Top             =   720
+      Visible         =   0   'False
+      Width           =   216
+   End
+   Begin VB.Image icnArrow 
+      Appearance      =   0  '2D
+      BorderStyle     =   1  'Fest Einfach
+      Height          =   216
+      Index           =   10
+      Left            =   5280
+      Picture         =   "toolbar.ctx":1CC8
+      ToolTipText     =   "Pfeil"
+      Top             =   480
+      Visible         =   0   'False
+      Width           =   216
+   End
+   Begin VB.Image icnArrow 
+      Appearance      =   0  '2D
+      BorderStyle     =   1  'Fest Einfach
+      Height          =   216
+      Index           =   9
+      Left            =   5040
+      Picture         =   "toolbar.ctx":2052
+      ToolTipText     =   "Pfeil"
+      Top             =   1200
+      Visible         =   0   'False
+      Width           =   216
+   End
+   Begin VB.Image icnArrow 
+      Appearance      =   0  '2D
+      BorderStyle     =   1  'Fest Einfach
+      Height          =   216
+      Index           =   7
+      Left            =   5040
+      Picture         =   "toolbar.ctx":23DC
+      ToolTipText     =   "Pfeil"
+      Top             =   960
+      Visible         =   0   'False
+      Width           =   216
+   End
+   Begin VB.Image icnArrow 
+      Appearance      =   0  '2D
+      BorderStyle     =   1  'Fest Einfach
+      Height          =   216
+      Index           =   6
+      Left            =   5040
+      Picture         =   "toolbar.ctx":2766
+      ToolTipText     =   "Pfeil"
+      Top             =   720
+      Visible         =   0   'False
+      Width           =   216
+   End
+   Begin VB.Image icnArrow 
+      Appearance      =   0  '2D
+      BorderStyle     =   1  'Fest Einfach
+      Height          =   216
+      Index           =   5
+      Left            =   5040
+      Picture         =   "toolbar.ctx":2AF0
+      ToolTipText     =   "Pfeil"
+      Top             =   480
+      Visible         =   0   'False
+      Width           =   216
+   End
+   Begin VB.Image icnArrow 
+      Appearance      =   0  '2D
+      BorderStyle     =   1  'Fest Einfach
+      Height          =   216
+      Index           =   4
+      Left            =   4800
+      Picture         =   "toolbar.ctx":2E7A
+      ToolTipText     =   "Pfeil"
+      Top             =   1200
+      Visible         =   0   'False
+      Width           =   216
+   End
+   Begin VB.Image icnArrow 
+      Appearance      =   0  '2D
+      BorderStyle     =   1  'Fest Einfach
+      Height          =   216
+      Index           =   2
+      Left            =   4800
+      Picture         =   "toolbar.ctx":3204
+      ToolTipText     =   "Pfeil"
+      Top             =   960
+      Visible         =   0   'False
+      Width           =   216
+   End
+   Begin VB.Image icnArrow 
+      Appearance      =   0  '2D
+      BorderStyle     =   1  'Fest Einfach
+      Height          =   216
+      Index           =   1
+      Left            =   4800
+      Picture         =   "toolbar.ctx":358E
+      ToolTipText     =   "Pfeil"
+      Top             =   720
+      Visible         =   0   'False
+      Width           =   216
+   End
+   Begin VB.Image icnArrow 
+      Appearance      =   0  '2D
+      BorderStyle     =   1  'Fest Einfach
+      Height          =   216
+      Index           =   0
+      Left            =   4800
+      Picture         =   "toolbar.ctx":3918
+      ToolTipText     =   "Pfeil"
+      Top             =   480
+      Visible         =   0   'False
+      Width           =   216
+   End
    Begin VB.Image tbTool 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   10
-      Left            =   6975
-      Picture         =   "toolbar.ctx":0402
+      Left            =   6972
+      Picture         =   "toolbar.ctx":3CA2
       ToolTipText     =   "Legende"
       Top             =   0
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image imgLegend 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   0
-      Left            =   2970
-      Picture         =   "toolbar.ctx":0804
-      Top             =   495
+      Left            =   2976
+      Picture         =   "toolbar.ctx":40A4
+      Top             =   492
       Visible         =   0   'False
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image imgLegend 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   2
       Left            =   2700
-      Picture         =   "toolbar.ctx":0C06
+      Picture         =   "toolbar.ctx":44A6
       Top             =   660
       Visible         =   0   'False
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image imgLegend 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   1
       Left            =   2700
-      Picture         =   "toolbar.ctx":1008
-      Top             =   450
+      Picture         =   "toolbar.ctx":48A8
+      Top             =   456
       Visible         =   0   'False
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image tbTool 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   6
-      Left            =   5655
-      Picture         =   "toolbar.ctx":140A
+      Left            =   5652
+      Picture         =   "toolbar.ctx":4CAA
       ToolTipText     =   "Verwischen"
       Top             =   0
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image imgRuler 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   1
       Left            =   660
-      Picture         =   "toolbar.ctx":180C
+      Picture         =   "toolbar.ctx":50AC
       ToolTipText     =   "Pixel-Lineal"
       Top             =   660
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image imgRuler 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   0
       Left            =   660
-      Picture         =   "toolbar.ctx":1C0E
-      Top             =   450
-      Width           =   255
+      Picture         =   "toolbar.ctx":54AE
+      Top             =   456
+      Width           =   204
    End
    Begin VB.Image imgSize 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   0
-      Left            =   2310
-      Picture         =   "toolbar.ctx":2010
+      Left            =   2316
+      Picture         =   "toolbar.ctx":58B0
       ToolTipText     =   "Bild zuschneiden"
-      Top             =   450
+      Top             =   456
       Visible         =   0   'False
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image imgSize 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   1
-      Left            =   2310
-      Picture         =   "toolbar.ctx":2412
+      Left            =   2316
+      Picture         =   "toolbar.ctx":5CB2
       Top             =   660
       Visible         =   0   'False
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image tbTool 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   18
-      Left            =   1875
-      Picture         =   "toolbar.ctx":2814
+      Left            =   1872
+      Picture         =   "toolbar.ctx":60B4
       ToolTipText     =   "Pixel-Lineal"
       Top             =   0
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Shape shBorder 
       BorderColor     =   &H00C0C000&
@@ -127,126 +319,127 @@ Begin VB.UserControl ToolBar
    End
    Begin VB.Image tbTool 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   14
-      Left            =   165
-      Picture         =   "toolbar.ctx":2C16
+      Left            =   168
+      Picture         =   "toolbar.ctx":64B6
       ToolTipText     =   "Menü"
       Top             =   0
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image tbTool 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   11
-      Left            =   7305
-      Picture         =   "toolbar.ctx":3018
+      Left            =   7308
+      Picture         =   "toolbar.ctx":68B8
       ToolTipText     =   "Text"
       Top             =   0
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image imgUndo 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   0
-      Left            =   1710
-      Picture         =   "toolbar.ctx":341A
-      Top             =   450
+      Left            =   1716
+      Picture         =   "toolbar.ctx":6CBA
+      Top             =   456
       Visible         =   0   'False
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image imgUndo 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   1
-      Left            =   1710
-      Picture         =   "toolbar.ctx":381C
-      Top             =   690
+      Left            =   1716
+      Picture         =   "toolbar.ctx":70BC
+      Top             =   696
       Visible         =   0   'False
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image imgRedo 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   0
-      Left            =   1950
-      Picture         =   "toolbar.ctx":3C1E
-      Top             =   450
+      Left            =   1956
+      Picture         =   "toolbar.ctx":74BE
+      Top             =   456
       Visible         =   0   'False
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image imgRedo 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   1
-      Left            =   1950
-      Picture         =   "toolbar.ctx":4020
-      Top             =   690
+      Left            =   1956
+      Picture         =   "toolbar.ctx":78C0
+      Top             =   696
       Visible         =   0   'False
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image imgNew 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   0
-      Left            =   990
-      Picture         =   "toolbar.ctx":4422
-      Top             =   450
+      Left            =   996
+      Picture         =   "toolbar.ctx":7CC2
+      Top             =   456
       Visible         =   0   'False
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image imgNew 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   1
-      Left            =   990
-      Picture         =   "toolbar.ctx":4824
-      Top             =   690
+      Left            =   996
+      Picture         =   "toolbar.ctx":80C4
+      Top             =   696
       Visible         =   0   'False
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image imgCopy 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   0
-      Left            =   1230
-      Picture         =   "toolbar.ctx":4C26
+      Left            =   1236
+      Picture         =   "toolbar.ctx":84C6
       ToolTipText     =   "Bild in die Zwischenablage kopieren"
-      Top             =   450
+      Top             =   456
       Visible         =   0   'False
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image imgCopy 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   1
-      Left            =   1230
-      Picture         =   "toolbar.ctx":5028
+      Left            =   1236
+      Picture         =   "toolbar.ctx":88C8
       ToolTipText     =   "Bild in die Zwischenablage kopieren"
-      Top             =   690
+      Top             =   696
       Visible         =   0   'False
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image tbSeparator 
       Appearance      =   0  '2D
-      Height          =   240
+      Height          =   192
       Index           =   2
-      Left            =   7515
-      Picture         =   "toolbar.ctx":542A
+      Left            =   7512
+      Picture         =   "toolbar.ctx":8CCA
       Top             =   0
-      Width           =   240
+      Width           =   192
    End
    Begin VB.Image tbTextstyle 
       Appearance      =   0  '2D
-      Height          =   105
-      Left            =   9990
-      Picture         =   "toolbar.ctx":57B4
+      Height          =   84
+      Left            =   10200
+      Picture         =   "toolbar.ctx":9054
       ToolTipText     =   "Schrifteinstellungen"
-      Top             =   90
-      Width           =   105
+      Top             =   96
+      Width           =   84
    End
    Begin VB.Label lblTextstyle 
       Appearance      =   0  '2D
+      AutoSize        =   -1  'True
       BackColor       =   &H80000005&
       Caption         =   " 8 - Verdana"
       BeginProperty Font 
@@ -259,210 +452,210 @@ Begin VB.UserControl ToolBar
          Strikethrough   =   0   'False
       EndProperty
       ForeColor       =   &H80000008&
-      Height          =   255
+      Height          =   216
       Left            =   7740
       TabIndex        =   0
       ToolTipText     =   "Schrifteinstellungen"
       Top             =   0
-      Width           =   2100
+      Width           =   1116
    End
    Begin VB.Image tbTool 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   0
-      Left            =   3795
-      Picture         =   "toolbar.ctx":58DE
+      Left            =   3792
+      Picture         =   "toolbar.ctx":917E
       ToolTipText     =   "Zeiger"
       Top             =   0
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image tbTool 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   1
-      Left            =   4095
-      Picture         =   "toolbar.ctx":5CE0
+      Left            =   4092
+      Picture         =   "toolbar.ctx":9580
       ToolTipText     =   "Freihand"
       Top             =   0
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image tbTool 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   2
-      Left            =   4395
-      Picture         =   "toolbar.ctx":60E2
+      Left            =   4392
+      Picture         =   "toolbar.ctx":9982
       ToolTipText     =   "Linie"
       Top             =   0
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image tbTool 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   3
-      Left            =   4695
-      Picture         =   "toolbar.ctx":64E4
+      Left            =   4692
+      Picture         =   "toolbar.ctx":9D84
       ToolTipText     =   "Rechteck"
       Top             =   0
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image tbTool 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   5
-      Left            =   5355
-      Picture         =   "toolbar.ctx":68E6
+      Left            =   5352
+      Picture         =   "toolbar.ctx":A186
       ToolTipText     =   "Markierer"
       Top             =   0
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image tbTool 
       Appearance      =   0  '2D
-      Height          =   240
+      Height          =   192
       Index           =   8
-      Left            =   6375
-      Picture         =   "toolbar.ctx":6CE8
+      Left            =   6372
+      Picture         =   "toolbar.ctx":A588
       ToolTipText     =   "Pfeil"
       Top             =   0
-      Width           =   240
+      Width           =   192
    End
    Begin VB.Image tbTool 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   7
-      Left            =   6015
-      Picture         =   "toolbar.ctx":7072
+      Left            =   6012
+      Picture         =   "toolbar.ctx":A912
       ToolTipText     =   "Füllen"
       Top             =   0
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image tbTool 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   4
-      Left            =   4995
-      Picture         =   "toolbar.ctx":7474
+      Left            =   4992
+      Picture         =   "toolbar.ctx":AD14
       ToolTipText     =   "Kreis"
       Top             =   0
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image tbTool 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   9
-      Left            =   6675
-      Picture         =   "toolbar.ctx":7876
+      Left            =   6672
+      Picture         =   "toolbar.ctx":B116
       ToolTipText     =   "Legende"
       Top             =   0
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image tbTool 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   21
-      Left            =   3135
-      Picture         =   "toolbar.ctx":7C78
+      Left            =   3132
+      Picture         =   "toolbar.ctx":B518
       ToolTipText     =   "Rückgängig"
       Top             =   0
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image tbTool 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   22
-      Left            =   3375
-      Picture         =   "toolbar.ctx":807A
+      Left            =   3372
+      Picture         =   "toolbar.ctx":B91A
       ToolTipText     =   "Wiederherstellen"
       Top             =   0
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image tbSeparator 
       Appearance      =   0  '2D
-      Height          =   240
+      Height          =   192
       Index           =   1
-      Left            =   3615
-      Picture         =   "toolbar.ctx":847C
+      Left            =   3612
+      Picture         =   "toolbar.ctx":BD1C
       Top             =   0
-      Width           =   240
+      Width           =   192
    End
    Begin VB.Image tbTool 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   16
-      Left            =   855
-      Picture         =   "toolbar.ctx":8806
+      Left            =   852
+      Picture         =   "toolbar.ctx":C0A6
       ToolTipText     =   "Bild in die Zwischenablage kopieren"
       Top             =   0
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image tbSeparator 
       Appearance      =   0  '2D
-      Height          =   240
+      Height          =   192
       Index           =   0
-      Left            =   2985
-      Picture         =   "toolbar.ctx":8C08
+      Left            =   2988
+      Picture         =   "toolbar.ctx":C4A8
       Top             =   0
-      Width           =   240
+      Width           =   192
    End
    Begin VB.Image tbTool 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   15
-      Left            =   495
-      Picture         =   "toolbar.ctx":8F92
+      Left            =   492
+      Picture         =   "toolbar.ctx":C832
       ToolTipText     =   "Neu aus Screenshot"
       Top             =   0
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image tbTool 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   19
-      Left            =   2175
-      Picture         =   "toolbar.ctx":9394
+      Left            =   2172
+      Picture         =   "toolbar.ctx":CC34
       ToolTipText     =   "Lupe"
       Top             =   0
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image tbTool 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   13
-      Left            =   1215
-      Picture         =   "toolbar.ctx":9796
+      Left            =   1212
+      Picture         =   "toolbar.ctx":D036
       ToolTipText     =   "Bild aus Zwischenablage einfügen"
       Top             =   0
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image tbTool 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   12
-      Left            =   2745
-      Picture         =   "toolbar.ctx":9B98
+      Left            =   2748
+      Picture         =   "toolbar.ctx":D438
       ToolTipText     =   "Bild zuschneiden"
       Top             =   0
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image tbTool 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   17
-      Left            =   1575
-      Picture         =   "toolbar.ctx":9F9A
+      Left            =   1572
+      Picture         =   "toolbar.ctx":D83A
       ToolTipText     =   "Rahmen/Schatten/Abrisskante(n) einfügen"
       Top             =   0
-      Width           =   255
+      Width           =   204
    End
    Begin VB.Image tbTool 
       Appearance      =   0  '2D
-      Height          =   255
+      Height          =   204
       Index           =   20
-      Left            =   2445
-      Picture         =   "toolbar.ctx":A39C
+      Left            =   2448
+      Picture         =   "toolbar.ctx":DC3C
       ToolTipText     =   "Verkleinern"
       Top             =   0
-      Width           =   255
+      Width           =   204
    End
 End
 Attribute VB_Name = "ToolBar"
@@ -470,6 +663,14 @@ Attribute VB_GlobalNameSpace = False
 Attribute VB_Creatable = True
 Attribute VB_PredeclaredId = False
 Attribute VB_Exposed = False
+' ==============================================================================
+' Modul:   ucToolBar
+' Projekt: Pixel-Lineal (Version 4.0)
+' Autor:   WW-Anwendungsentwicklung (W. Wolf) - https://www.ww-a.de
+' Lizenz:  MIT License - Freie Verwendung, Bearbeitung und Weitergabe gestattet,
+'          sofern dieser Urheberrechts- und Lizenzvermerk erhalten bleibt.
+'          Ohne Gewährleistung / Haftung für eventuelle Schäden.
+' ==============================================================================
 Option Explicit
 
 Private mSelected(1) As Integer
@@ -521,8 +722,8 @@ Public Enum tbBorder
 End Enum
     
 
-Public Event Click(ByVal value As tbButtons, ByVal X As Long)
-Public Event Change(ByVal newValue As tbButtons, ByVal OldValue As tbButtons, ByRef cancel As Boolean)
+Public Event Click(ByVal Value As tbButtons, ByVal X As Long)
+Public Event Change(ByVal NewValue As tbButtons, ByVal OldValue As tbButtons, ByRef cancel As Boolean)
 Public Event MenuClick(Name As String, Caption As String, Index As Integer, Checked As Boolean)
 
 
@@ -534,10 +735,17 @@ Public Property Let Arrow(ByVal vNewValue As Integer)
 Dim i As Integer
     If vNewValue = 3 Or vNewValue = 8 Or vNewValue = 13 Or vNewValue = 18 Or vNewValue > 19 Then vNewValue = 0
     mArrowStyle = vNewValue
-    tbTool(tbArrow).Picture = frmMenu.picMenuArrow(mArrowStyle)
-    For i = frmMenu.mnuArrow.LBound To frmMenu.mnuArrow.UBound
-        frmMenu.mnuArrow(i).Checked = (i = mArrowStyle)
+    tbTool(tbArrow).Picture = icnArrow(mArrowStyle)
+    For i = Menu.mnuArrow.LBound To Menu.mnuArrow.UBound
+        Menu.mnuArrow(i).Checked = (i = mArrowStyle)
     Next i
+    
+    ' Falls Multi-Tool Legende aktiv ist, aber ein Mauszeiger (4, 9, 14, 19) gewählt wurde -> Legende abwählen
+    If mSelected(1) = tbLegend And (mArrowStyle = 4 Or mArrowStyle = 9 Or mArrowStyle = 14 Or mArrowStyle = 19) Then
+        mSelected(1) = -1
+        tbTool(tbLegend).Picture = imgLegend(0).Picture
+        tbTool(tbLegend).BorderStyle = vbBSNone
+    End If
 End Property
 
 Public Property Get Enabled(Button As tbButtons) As Boolean
@@ -558,51 +766,52 @@ Public Property Let Enabled(Button As tbButtons, ByVal vNewValue As Boolean)
     End Select
 End Property
 Public Property Get FontBackground() As Long
-    FontBackground = lblTextstyle.BackColor
+    FontBackground = lblTextstyle.backColor
 End Property
 Public Property Let FontBackground(ByVal vNewValue As Long)
-    lblTextstyle.BackColor = vNewValue
+    lblTextstyle.backColor = vNewValue
 End Property
 Public Property Get Font() As StdFont
     Set Font = New StdFont
     Font = lblTextstyle.Font
     Font.Size = mFontSize
 End Property
-Public Property Get FontBold() As Boolean
-    FontBold = lblTextstyle.FontBold
+Public Property Get fontBold() As Boolean
+    fontBold = lblTextstyle.fontBold
 End Property
-Public Property Let FontBold(ByVal vNewValue As Boolean)
-    lblTextstyle.FontBold = vNewValue
+Public Property Let fontBold(ByVal vNewValue As Boolean)
+    lblTextstyle.fontBold = vNewValue
 End Property
-Public Property Get FontColor() As Long
-    FontColor = lblTextstyle.ForeColor
+Public Property Get fontColor() As Long
+    fontColor = lblTextstyle.ForeColor
 End Property
-Public Property Let FontColor(ByVal vNewValue As Long)
+Public Property Let fontColor(ByVal vNewValue As Long)
     If vNewValue > 16777215 Then vNewValue = 16777215
     lblTextstyle.ForeColor = vNewValue
 End Property
-Public Property Get FontItalic() As Boolean
-    FontItalic = lblTextstyle.FontItalic
+Public Property Get fontItalic() As Boolean
+    fontItalic = lblTextstyle.fontItalic
 End Property
-Public Property Let FontItalic(ByVal vNewValue As Boolean)
-    lblTextstyle.FontItalic = vNewValue
+Public Property Let fontItalic(ByVal vNewValue As Boolean)
+    lblTextstyle.fontItalic = vNewValue
 End Property
 
 '========================================
 
-Public Property Get FontName() As String
-    FontName = lblTextstyle.FontName
+Public Property Get fontName() As String
+    fontName = lblTextstyle.fontName
 End Property
-Public Property Let FontName(ByVal vNewValue As String)
-    lblTextstyle.FontName = vNewValue
+Public Property Let fontName(ByVal vNewValue As String)
+    lblTextstyle.fontName = vNewValue
     lblTextstyle.Caption = mFontSize & " - " & vNewValue
+    tbTextstyle.Left = lblTextstyle.Left + lblTextstyle.Width + 8
 End Property
 Public Property Get FontSize() As Single
     FontSize = mFontSize
 End Property
 Public Property Let FontSize(ByVal vNewValue As Single)
     mFontSize = vNewValue
-    lblTextstyle.Caption = mFontSize & " - " & lblTextstyle.FontName
+    lblTextstyle.Caption = mFontSize & " - " & lblTextstyle.fontName
 End Property
 Public Property Get FontStrikethru() As Boolean
     FontStrikethru = lblTextstyle.FontStrikethru
@@ -610,11 +819,11 @@ End Property
 Public Property Let FontStrikethru(ByVal vNewValue As Boolean)
     lblTextstyle.FontStrikethru = vNewValue
 End Property
-Public Property Get FontUnderline() As Boolean
-    FontUnderline = lblTextstyle.FontUnderline
+Public Property Get fontUnderline() As Boolean
+    fontUnderline = lblTextstyle.fontUnderline
 End Property
-Public Property Let FontUnderline(ByVal vNewValue As Boolean)
-    lblTextstyle.FontUnderline = vNewValue
+Public Property Let fontUnderline(ByVal vNewValue As Boolean)
+    lblTextstyle.fontUnderline = vNewValue
 End Property
 
 
@@ -635,8 +844,8 @@ Public Property Get SelectedEx() As tbButtons
     SelectedEx = mSelected(1)
 End Property
 
-Public Sub SetButtonShift(value As Boolean)
-    If value Then
+Public Sub SetButtonShift(Value As Boolean)
+    If Value Then
         tbTool(tbNew).Picture = imgNew(1).Picture
         tbTool(tbCopy).Picture = imgCopy(1).Picture
         tbTool(tbCrop).Picture = imgSize(1).Picture
@@ -658,7 +867,7 @@ Public Sub SetButtonShift(value As Boolean)
 End Sub
 
 Private Sub UserControl_Initialize()
-    UserControl.Height = 375
+    UserControl.Height = 330
     shBorder.Move 0, 3
     tbTool(tbMenu).Move 4, 4, 17, 17
     tbTool(tbNew).Move tbTool(tbMenu).Left + 20, 4, 17, 17
@@ -690,7 +899,7 @@ Private Sub UserControl_Initialize()
     tbTextstyle.Move lblTextstyle.Left + lblTextstyle.Width - 12, 8
     tbTextstyle.ZOrder
     mFontSize = 8
-    lblTextstyle.Caption = mFontSize & " - " & lblTextstyle.FontName
+    lblTextstyle.Caption = mFontSize & " - " & lblTextstyle.fontName
     shBorder.ZOrder
     mSelected(1) = -1
     
@@ -777,10 +986,7 @@ Dim pmChecked As Boolean
             RaiseEvent Click(tbExtend, tbTool(Index).Left)
             Exit Sub
         End If
-        If Index = tbArrow Then
-            pmName = "Arrow"
-            If frmMenu.GetPopupMenu(UserControl.Parent, tbTool(Index).Left * LTwipsPerPixelX, UserControl.Height, pmName, pmCaption, pmIndex, pmChecked) Then Me.Arrow = pmIndex
-        End If
+        
         If CBool(GetAsyncKeyState(vbKeyShift) And KEY_PRESSED) And ( _
                 (mSelected(0) = tbLine And Index = tbLegend) Or _
                 (mSelected(0) = tbArrow And Index = tbLegend And Not (mArrowStyle = 4 Or mArrowStyle = 9 Or mArrowStyle = 14 Or mArrowStyle = 19))) Then
@@ -805,6 +1011,7 @@ Dim pmChecked As Boolean
                 mSelected(0) = Index
             End If
         End If
+        
         For i = 0 To tbMenu - 1
             If i = mSelected(0) Or i = mSelected(1) Then
                 tbTool(i).BorderStyle = vbFixedSingle
@@ -812,17 +1019,28 @@ Dim pmChecked As Boolean
                 tbTool(i).BorderStyle = vbBSNone
             End If
         Next
+        
+        ' 2. Jetzt erst das Pfeil-Menü öffnen (Button & Mauszeiger sind bereits aktiv!)
+        If Index = tbArrow Then
+            ' Sicherstellen, dass mSelected(0) = tbArrow auch in UpdateArrowCursor bereits aktiv ist:
+            UserControl.Parent.ResetCursor tbArrow
+            pmName = "Arrow"
+            If Menu.GetPopupMenu(UserControl.Parent, tbTool(Index).Left * LTwipsPerPixelX, UserControl.Height, pmName, pmCaption, pmIndex, pmChecked) Then
+                Me.Arrow = pmIndex
+                UserControl.Parent.ResetCursor tbArrow
+            End If
+        End If
 
     ElseIf Index = tbMenu Then
         RaiseEvent Click(Index, tbTool(Index).Left)
         pmName = "File"
-        If frmMenu.GetPopupMenu(UserControl.Parent, tbTool(Index).Left * LTwipsPerPixelX, UserControl.Height, pmName, pmCaption, pmIndex, pmChecked) Then
+        If Menu.GetPopupMenu(UserControl.Parent, tbTool(Index).Left * LTwipsPerPixelX, UserControl.Height, pmName, pmCaption, pmIndex, pmChecked) Then
             RaiseEvent MenuClick(pmName, pmCaption, pmIndex, pmChecked)
         End If
     ElseIf Index = tbBorderStyle Then
         RaiseEvent Click(Index, tbTool(Index).Left)
         pmName = "Border"
-        If frmMenu.GetPopupMenu(UserControl.Parent, tbTool(Index).Left * LTwipsPerPixelX, UserControl.Height, pmName, pmCaption, pmIndex, pmChecked) Then
+        If Menu.GetPopupMenu(UserControl.Parent, tbTool(Index).Left * LTwipsPerPixelX, UserControl.Height, pmName, pmCaption, pmIndex, pmChecked) Then
             RaiseEvent MenuClick(pmName, pmCaption, pmIndex, pmChecked)
         End If
     Else
