@@ -25,7 +25,6 @@ This project (**Pixel-Lineal**) incorporates source code components from third-p
 * **Modifications:** None (used unmodified)
 * **License:** MIT License
 
-```text
 Copyright (c) Project Nayuki. (MIT License)
 Copyright (c) wqweto@gmail.com (MIT License)
 
@@ -45,7 +44,9 @@ subject to the following conditions:
   liability, whether in an action of contract, tort or otherwise, arising from,
   out of or in connection with the Software or the use or other dealings in the
   Software.
-  
+
+---
+
 ## 3. `mdBlurBitmap.bas` — Fast Gaussian Blur (GDI / Machine-Code Thunks)
 Copyright (c) Vlad Vissoultchev
 
@@ -66,6 +67,8 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
 
 ## 4. `modMenuColor.bas` — Menu Background Coloring (SetMenuInfo)
 Dieser Source stammt von [http://www.activevb.de](http://www.activevb.de)
